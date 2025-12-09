@@ -1,0 +1,2 @@
+# beta file
+Sample beta text file

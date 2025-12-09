@@ -1,0 +1,10 @@
+ERROR entries:
+2025-12-01 12:00:01 ERROR serviceB request_id=def456 status=500 time_ms=102
+
+Status code frequency:
+200: 2
+429: 1
+500: 1
+
+Average time_ms for INFO:
+20.5
